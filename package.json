@@ -6,7 +6,14 @@
         "dev": "tsx index.ts"
     },
     "dependencies": {
+        "@anthropic-ai/sdk": "^0.95.2",
+        "dotenv": "^17.4.2",
+        "express": "^5.2.1"
     },
     "devDependencies": {
+        "@types/express": "^5.0.6",
+        "@types/node": "^25.7.0",
+        "tsx": "^4.21.0",
+        "typescript": "^6.0.3"
     }
 }

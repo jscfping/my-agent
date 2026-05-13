@@ -19,8 +19,9 @@ service不會呼叫service，repository不會呼叫repository，service只能呼
 寫的程式碼、註解、文件、UI皆使用英文
 
 字串使用雙引號而非單引號
+要分號
 
 Promise的相關非同步方法使用Async命名結尾
-
+一個類別一個檔案
 
 
